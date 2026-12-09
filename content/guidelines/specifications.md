@@ -15,6 +15,28 @@ Specific calls will be issued for Community Reviews. However, even for published
 
 In the following all ETSI specifications and candidate specifications are documented.
 
+# DASH-IF Candidate Specification: JSON Representation of DASH MPD (Community Review)
+
+## Scope
+This specification defines how an MPEG-DASH Media Presentation Description (MPD) is expressed in JSON. The representation is derived from the MPD XML schema of ISO/IEC 23009-1, so that an MPD can be converted between XML and JSON in both directions. The document covers:
+-	the conversion of the MPD XML schema to a JSON Schema;
+-	the conversion of MPD documents from XML to JSON and from JSON to XML;
+-	namespaces and extension content, such as content protection signalling;
+-	MPD Patch documents in JSON;
+-	remote elements with JSON responses.
+
+The media presentation model, the segment formats and the timing model of MPEG-DASH are unchanged.
+
+## Disclaimer for Community Review
+This document is technically stable, but public is asked for comments in order to improve details. Community Review documents are published on the DASH-IF WG website in order to get feedback from the industry on tools and features that are documented for improved interoperability. For each of the documents, comments may be submitted on the technologies itself, on specific features, etc. These documents are only published temporarily for community review and will be replaced by a full version after the commenting period has closed and the comments have been addressed.
+The following document is open for community review since December 9, 2026 until February 28, 2027. Once the comments from community review are addressed, the document will be published as a DASH-IF Candidate Technical Specification. Please use github Bugtracker for any feedback: https://github.com/Dash-Industry-Forum/dash-json-schema/issues.
+
+## Latest Version
+* [JSON Representation of DASH MPD v0.9 (HTML)](https://dashif.org/dash-json-schema/)
+* [JSON Representation of DASH MPD v0.9 (PDF)](https://dashif.org/dash-json-schema/dash-json.pdf)
+* [Community Review release v0.9-cr](https://github.com/Dash-Industry-Forum/dash-json-schema/releases/tag/v0.9-cr)
+* [JSON Schemas and reference tools](https://github.com/Dash-Industry-Forum/dash-json-schema)
+
 # DASH-IF Candidate Specification: Watermarking API for Encoder Integration (Community Review)
 
 ## Scope
