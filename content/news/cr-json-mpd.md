@@ -1,8 +1,8 @@
-### DASH-IF announces Public Community Review for Candidate Specification: JSON Representation of DASH MPD
+### DASH-IF announces Public Community Review: JSON Representation of DASH MPD, Community Review Specification — Version 0.9
 
-On December 9th, 2026, DASH-IF published the [DASH-IF Candidate Specification: JSON Representation of DASH MPD](https://dashif.org/dash-json-schema/) for community review.
+On December 9th, 2026, DASH-IF published the [DASH-IF Community Review Specification — Version 0.9: JSON Representation of DASH MPD](https://dashif.org/dash-json-schema/) for community review.
 
-JSON is the common data format of web and application platforms. Players and services already convert MPDs to JSON in their own ways, and the results are not interchangeable. The specification defines one representation that is derived from the MPD XML schema of ISO/IEC 23009-1 and can be converted to XML and back. The document comprises:
+JSON is the common data format of web and application platforms. The specification defines a JSON representation of the MPD that is derived from the MPD XML schema of ISO/IEC 23009-1 and can be converted to XML and back. The document comprises:
 - the conversion of the MPD XML schema to a JSON Schema;
 - the conversion of MPD documents between XML and JSON, including namespaces and extension content;
 - a JSON form of MPD Patch documents;

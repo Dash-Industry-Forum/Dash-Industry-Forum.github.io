@@ -15,7 +15,7 @@ Specific calls will be issued for Community Reviews. However, even for published
 
 In the following all ETSI specifications and candidate specifications are documented.
 
-# DASH-IF Candidate Specification: JSON Representation of DASH MPD (Community Review)
+# DASH-IF Community Review Specification — Version 0.9: JSON Representation of DASH MPD
 
 ## Scope
 This specification defines how an MPEG-DASH Media Presentation Description (MPD) is expressed in JSON. The representation is derived from the MPD XML schema of ISO/IEC 23009-1, so that an MPD can be converted between XML and JSON in both directions. The document covers:
