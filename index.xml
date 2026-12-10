@@ -208,7 +208,7 @@
       <link>https://dash-industry-forum.github.io/news/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://dash-industry-forum.github.io/news/</guid>
-      <description>December 6, 2024 &amp;ndash; SVTA DASH-IF WG publishes &amp;ldquo;Watermarking API for Encoder Integration&amp;rdquo; for Community Review.&#xA;July 23, 2024 &amp;ndash; DASH Industry Forum (DASH-IF) Becomes Part of the SVTA.&#xA;July 16, 2024 &amp;ndash; DASH-IF updates Identifier submission form.&#xA;April 17, 2024 &amp;ndash; DASH-IF awarded Excellence in DASH award at ACM MMSys 2024.&#xA;February 28, 2024 &amp;ndash; DASH-IF publishes Live Media Ingest version 1.2 to support 3GPP specifications referencing the DASH-IF specification.</description>
+      <description>December 9, 2026 &amp;ndash; SVTA DASH-IF WG publishes &amp;ldquo;JSON Representation of DASH MPD&amp;rdquo; for Community Review.&#xA;December 6, 2024 &amp;ndash; SVTA DASH-IF WG publishes &amp;ldquo;Watermarking API for Encoder Integration&amp;rdquo; for Community Review.&#xA;July 23, 2024 &amp;ndash; DASH Industry Forum (DASH-IF) Becomes Part of the SVTA.&#xA;July 16, 2024 &amp;ndash; DASH-IF updates Identifier submission form.&#xA;April 17, 2024 &amp;ndash; DASH-IF awarded Excellence in DASH award at ACM MMSys 2024.&#xA;February 28, 2024 &amp;ndash; DASH-IF publishes Live Media Ingest version 1.</description>
     </item>
     <item>
       <title>Contact</title>
@@ -279,6 +279,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://dash-industry-forum.github.io/news/content-steering-2/</guid>
       <description>DASH-IF announces 2nd Community Review: Candidate Technical Specification on Content Steering for DASH On December 21st, 2022, DASH-IF published the DASH-IF Candidate Technical Specification on Content Steering for DASH is available here for a 2nd community review. After receiving excellent feedback from the community for the first review, the spec was updated within DASH-IF.&#xA;Scope of the specification: Content distributors often use multiple Content Delivery Networks (CDNs) to distribute their content to the end-users.</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://dash-industry-forum.github.io/news/cr-json-mpd/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://dash-industry-forum.github.io/news/cr-json-mpd/</guid>
+      <description>DASH-IF announces Public Community Review: JSON Representation of DASH MPD, Community Review Specification — Version 0.9 On December 9th, 2026, DASH-IF published the DASH-IF Community Review Specification — Version 0.9: JSON Representation of DASH MPD for community review.&#xA;JSON is the common data format of web and application platforms. The specification defines a JSON representation of the MPD that is derived from the MPD XML schema of ISO/IEC 23009-1 and can be converted to XML and back.</description>
     </item>
     <item>
       <title></title>

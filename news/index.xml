@@ -37,6 +37,13 @@
     </item>
     <item>
       <title></title>
+      <link>https://dash-industry-forum.github.io/news/cr-json-mpd/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://dash-industry-forum.github.io/news/cr-json-mpd/</guid>
+      <description>DASH-IF announces Public Community Review: JSON Representation of DASH MPD, Community Review Specification — Version 0.9 On December 9th, 2026, DASH-IF published the DASH-IF Community Review Specification — Version 0.9: JSON Representation of DASH MPD for community review.&#xA;JSON is the common data format of web and application platforms. The specification defines a JSON representation of the MPD that is derived from the MPD XML schema of ISO/IEC 23009-1 and can be converted to XML and back.</description>
+    </item>
+    <item>
+      <title></title>
       <link>https://dash-industry-forum.github.io/news/cr-watermarking-api/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://dash-industry-forum.github.io/news/cr-watermarking-api/</guid>
